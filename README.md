@@ -58,8 +58,8 @@ Double-click `START_ERM.bat`. It creates a virtual environment, installs depende
 ### Manual (any OS)
 
 ```bash
-git clone https://github.com/AryanJoshi00/blockchain-ledger-lab.git
-cd blockchain-ledger-lab
+git clone https://github.com/AryanJoshi00/BFElab-advancedCRM.git
+cd BFElab-advancedCRM
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate
