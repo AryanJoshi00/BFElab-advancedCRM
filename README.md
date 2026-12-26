@@ -4,6 +4,8 @@
 
 Built as a project for the **Blockchain for Enterprise** subject.
 
+![Ledger dashboard with chain verification](docs/screenshots/ledger.jpg)
+
 ## Overview
 
 ERM shows how a blockchain secures business records such as purchase orders and supplier transactions. Every record sits in a hash-linked block. Change any past record and verification fails, and the tampering lab shows exactly which check caught it.
