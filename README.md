@@ -56,8 +56,8 @@ Double-click `START_ERM.bat`. It creates a virtual environment, installs depende
 ### Manual (any OS)
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/AryanJoshi00/blockchain-ledger-lab.git
+cd blockchain-ledger-lab
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate
